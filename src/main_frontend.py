@@ -22,6 +22,7 @@ from core.data_engine import DataEngine
 from core.event_bus import EventBus, Events
 from core.module_registry import ModuleRegistry
 from core.world import World
+from version import __version__
 
 
 class WorldForgeApp:
@@ -48,7 +49,7 @@ class WorldForgeApp:
         
         # Create viewport (the main window)
         dpg.create_viewport(
-            title="WorldForge - Desktop Worldbuilding Application",
+            title=f"WorldForge v{__version__} - Desktop Worldbuilding Application",
             width=1024,
             height=768,
             resizable=True
@@ -342,7 +343,7 @@ class WorldForgeApp:
         with dpg.window(label="About WorldForge", modal=True, tag="about_dialog", width=400, height=300):
             dpg.add_text("WorldForge - Desktop Worldbuilding Application")
             dpg.add_separator()
-            dpg.add_text("Version 1.0")
+            dpg.add_text(f"Version {__version__}")
             dpg.add_text("A modular worldbuilding tool with plugin architecture")
             dpg.add_separator()
             dpg.add_text("Features:")
