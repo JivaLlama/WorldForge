@@ -1,0 +1,37 @@
+version: "1.0.0"
+
+entities:
+  test_entity:
+    fields:
+      name: {type: string, required: true}
+      data: {type: string, default: "test"}
+      value: {type: integer, default: 0}
+    indexes: [name]
+  
+  character:
+    fields:
+      name: {type: string, required: true}
+      race: {type: string, default: "Human"}
+      class: {type: string, default: "Fighter"}
+      level: {type: integer, default: 1}
+      hp: {type: integer, default: 10}
+      stats: {type: object, default: {}}
+    indexes: [name]
+  
+  location:
+    fields:
+      name: {type: string, required: true}
+      description: {type: string, default: ""}
+      coordinates: {type: object, default: {}}
+    indexes: [name]
+  
+  map_pin:
+    fields:
+      map_id: {type: string, required: true}
+      x: {type: float, required: true}
+      y: {type: float, required: true}
+      label: {type: string, default: ""}
+      color: {type: string, default: "#FF0000"}
+    indexes: [map_id]
+
+plugin_schemas: {}  # Plugins can register their schemas here

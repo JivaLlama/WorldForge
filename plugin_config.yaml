@@ -1,0 +1,27 @@
+plugins:
+  character_plugin:
+    enabled: true
+    priority: 1
+    config:
+      default_template: "d20"
+      auto_save: true
+  
+  map_plugin:
+    enabled: true
+    priority: 2
+    config:
+      default_color: "#FF0000"
+      default_icon: "circle"
+  
+  # Future plugins
+  timeline_plugin:
+    enabled: false
+    priority: 10
+    config:
+      default_timeline: "main"
+  
+  graph_view_plugin:
+    enabled: false
+    priority: 20
+    config:
+      layout_algorithm: "force_directed"

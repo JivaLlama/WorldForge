@@ -1,0 +1,6 @@
+name: "Example World"
+calendar_type: "Gregorian"
+magic_system: "Generic"
+default_scale: "miles"
+time_period: "Medieval Fantasy"
+description: "A world of adventure and mystery"
