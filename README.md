@@ -28,6 +28,25 @@ WorldForge uses a modern plugin-based architecture with three core components:
 
 ## Installation
 
+### Option 1: Conda Environment (Recommended)
+
+1. Clone this repository
+2. Create and activate conda environment:
+   ```bash
+   # Using the setup script (recommended)
+   ./setup_conda_env.sh
+   
+   # Or manually
+   conda env create -f environment.yml
+   conda activate worldforge
+   ```
+3. Run the application:
+   ```bash
+   ./run_worldforge.sh
+   ```
+
+### Option 2: pip Installation
+
 1. Clone this repository
 2. Install dependencies:
    ```bash
@@ -125,6 +144,34 @@ WorldForge/
 ```
 
 ## Development
+
+### Environment Management
+
+#### Conda Environment Commands
+
+```bash
+# Activate environment
+conda activate worldforge
+
+# Deactivate environment
+conda deactivate
+
+# Update environment
+conda env update -f environment.yml
+
+# Remove environment
+conda env remove -n worldforge
+
+# List environments
+conda env list
+```
+
+#### Development Dependencies
+
+The conda environment includes:
+- **Core dependencies**: dearpygui, pyyaml, pillow, markdown-it-py
+- **Development tools**: bump2version for version management
+- **Optional tools**: pytest, black, flake8 (commented in requirements-conda.txt)
 
 ### Core Infrastructure
 
